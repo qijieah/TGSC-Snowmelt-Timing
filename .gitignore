@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+*.joblib
+*.pth
+*.npz
+*.7z
+*.zip
+private_data/
+models/
+outputs/
