@@ -46,3 +46,10 @@ For the primary-domain HPD levels, use the exact mapping below.
 Model outputs are Start and End times in minutes.
 
 The companion model archive contains six frozen predictors for each supervision label. XGBoost model loading was tested with version 2.1.4.
+
+## Downloads
+
+- [Demonstration data and trained prediction models](https://github.com/qijieah/TGSC-Snowmelt-Timing/releases/tag/v1.0.0)
+- [Research data](https://pan.baidu.com/s/1hf7S6PLTsRM0oR7NQF9ryA?pwd=97d4) (Access code: 97d4)
+
+The research data archive password is available from the corresponding author upon request.
